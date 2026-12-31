@@ -5,6 +5,7 @@ CS undergrad based in Bangalore. Here's some of the open-source work I've had me
 <!-- MERGED-PRS:START -->
 | Repository | Pull Request | Merged |
 | :--- | :--- | :--- |
+| [fossasia/visdom](https://github.com/fossasia/visdom) | [#2687 — fix(server): handle env_path=None in _serve without crashing](https://github.com/fossasia/visdom/pull/2687) | 2026-12-31 |
 | [fossasia/visdom](https://github.com/fossasia/visdom) | [#2664 — fix(client): emit barmode group when un-stacking bars in update_window_opts](https://github.com/fossasia/visdom/pull/2664) | 2026-12-31 |
 | [accordproject/apap](https://github.com/accordproject/apap) | [#703 — fix(server): trim host in localHttpOrigin before IPv6 check](https://github.com/accordproject/apap/pull/703) | 2026-12-31 |
 | [apache/fineract](https://github.com/apache/fineract) | [#7480 — FINERACT-3212: Normalize underscore regional locales in date parsing](https://github.com/apache/fineract/pull/7480) | 2026-12-31 |
