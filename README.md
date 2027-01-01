@@ -1,6 +1,17 @@
 ### Hi, I'm Vansh
 
-CS undergrad based in Bangalore. Here's some of the open-source work I've had merged recently:
+CS undergrad in Bangalore. I fix bugs in open source and build developer tools.
+
+**Things I've built**
+
+- [gh-why](https://github.com/Vansh-Pathak-24/gh-why) — explain why a GitHub Actions run failed and reproduce just that step locally without Docker
+- [gsoc-proof](https://github.com/Vansh-Pathak-24/gsoc-proof) — find unclaimed GSoC issues and summarize your cross-org PR history
+- [git-storyline](https://github.com/Vansh-Pathak-24/git-storyline) — replay a GitHub PR or git commit range commit by commit in one HTML file
+
+**I work with:** TypeScript, Python, React
+**Find me:** [ha1kan.dev](https://ha1kan.dev)
+
+#### Recent merged pull requests
 
 <!-- MERGED-PRS:START -->
 | Repository | Pull Request | Merged |
