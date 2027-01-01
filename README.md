@@ -16,6 +16,7 @@ CS undergrad in Bangalore. I fix bugs in open source and build developer tools.
 <!-- MERGED-PRS:START -->
 | Repository | Pull Request | Merged |
 | :--- | :--- | :--- |
+| [AOSSIE-Org/Gitcord-GithubDiscordBot](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot) | [#485 — fix(roles): compare Discord role names case-insensitively (#436)](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/485) | 2027-01-01 |
 | [apache/fineract](https://github.com/apache/fineract) | [#7480 — FINERACT-3212: Normalize underscore regional locales in date parsing](https://github.com/apache/fineract/pull/7480) | 2026-12-31 |
 | [fossasia/visdom](https://github.com/fossasia/visdom) | [#2687 — fix(server): handle env_path=None in _serve without crashing](https://github.com/fossasia/visdom/pull/2687) | 2026-12-31 |
 | [fossasia/visdom](https://github.com/fossasia/visdom) | [#2664 — fix(client): emit barmode group when un-stacking bars in update_window_opts](https://github.com/fossasia/visdom/pull/2664) | 2026-12-31 |
